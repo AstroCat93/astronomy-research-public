@@ -1,0 +1,176 @@
+{
+ "check_seconds": 5.663101869009552,
+ "results": {
+  "direct": {
+   "mean": 2.407212533903535e-14,
+   "sd": 1.099120794378905e-14,
+   "prediction": 9.058148290299938e-13,
+   "logZ": 0.0,
+   "held_score": 0.0,
+   "ok": true,
+   "quantiles": 0.0,
+   "minimum": 6.821210263296962e-13,
+   "pred_ppm": 1.2369127944111824e-10,
+   "held_ppm": 3.637978807091713e-12,
+   "held_Q": 1.4566126083082054e-13,
+   "hash_b": "cc40acb9d9d39742cf29cdb99a231de1cef3298527e3f14da43cd538a67c2666",
+   "delta_b": 2.1827872842550278e-11,
+   "hash_ll": "e66cc6ab67865573d589da15f9e1f1072335bf02591acf71fde9f3f775ecb05f",
+   "delta_ll": 5.002220859751105e-12,
+   "shape": [
+    16,
+    513825
+   ],
+   "pass": true,
+   "times": {
+    "N": 513825,
+    "gas": 7905,
+    "fill": 15,
+    "hit": 7890,
+    "first_sweep_extra": 1,
+    "imports": 6.5244284119980875,
+    "init": 5.5493331820034655,
+    "first": 1.0010823920019902,
+    "inputs": 0.011175502993864939,
+    "physical": 4746.143371768005,
+    "posterior": 16.80069896200439,
+    "store": 0.06211741699371487,
+    "warm": 4763.017363649997,
+    "cold": 4776.092207636,
+    "cpu": 4761.370611647,
+    "rss": 2170.375,
+    "affinity": [
+     1
+    ],
+    "threads": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "archive": 0.1415683369996259,
+    "archived": {
+     "mean": 2.407212533903535e-14,
+     "sd": 1.099120794378905e-14,
+     "prediction": 9.058148290299938e-13,
+     "logZ": 0.0,
+     "held_score": 0.0,
+     "ok": true
+    }
+   }
+  },
+  "factor": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "prediction": 0.0,
+   "logZ": 0.0,
+   "held_score": 0.0,
+   "ok": true,
+   "quantiles": 0.0,
+   "minimum": 0.0,
+   "pred_ppm": 0.0,
+   "held_ppm": 0.0,
+   "held_Q": 0.0,
+   "hash_b": "9be207341b5f05c0609ec38aa765d35268686ea49286570b33bc967d90791cf5",
+   "delta_b": 0.0,
+   "hash_ll": "785edc3cff9a133f4dd966d1da81b4026c965d9a31caef909299102c3be83ec2",
+   "delta_ll": 0.0,
+   "shape": [
+    16,
+    513825
+   ],
+   "pass": true,
+   "times": {
+    "N": 513825,
+    "gas": 7905,
+    "fill": 15,
+    "hit": 7890,
+    "first_sweep_extra": 1,
+    "imports": 7.163735876005376,
+    "init": 6.658942012989428,
+    "first": 1.0305633140087593,
+    "inputs": 0.012806979997549206,
+    "physical": 508.8331594100018,
+    "posterior": 17.108845740993274,
+    "store": 0.08291261301201303,
+    "warm": 526.0377247440047,
+    "cold": 540.8909659470082,
+    "cpu": 540.77954817,
+    "rss": 2195.2734375,
+    "affinity": [
+     2
+    ],
+    "threads": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "archive": 0.22952952899504453,
+    "archived": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "prediction": 0.0,
+     "logZ": 0.0,
+     "held_score": 0.0,
+     "ok": true
+    }
+   }
+  },
+  "binfirst": {
+   "mean": 9.315688523507539e-14,
+   "sd": 4.1522341120980855e-14,
+   "prediction": 1.681441939934797e-12,
+   "logZ": 4.547473508864641e-13,
+   "held_score": 2.2737367544323206e-13,
+   "ok": true,
+   "quantiles": 0.0,
+   "minimum": 2.2311041902867146e-12,
+   "pred_ppm": 2.219167072325945e-10,
+   "held_ppm": 1.0913936421275139e-11,
+   "held_Q": 3.268496584496461e-13,
+   "hash_b": "01b7f9e7902f5e95708c72de664182188af1e86cc53802d75d7d5eb3342632ee",
+   "delta_b": 4.3655745685100555e-11,
+   "hash_ll": "5b832b23b6b5864457417655cc36b16fcfe8057530935371495b26ab2f4cfdd4",
+   "delta_ll": 1.2732925824820995e-11,
+   "shape": [
+    16,
+    513825
+   ],
+   "pass": true,
+   "times": {
+    "N": 513825,
+    "gas": 7905,
+    "fill": 15,
+    "hit": 7890,
+    "first_sweep_extra": 1,
+    "imports": 6.804165612003999,
+    "init": 7.244438323992654,
+    "first": 1.2828888710064348,
+    "inputs": 0.010805445999721996,
+    "physical": 409.5858655839984,
+    "posterior": 19.14169037200918,
+    "store": 0.06547040298755746,
+    "warm": 428.80383180499484,
+    "cold": 444.13532461199793,
+    "cpu": 443.725100538,
+    "rss": 2196.9609375,
+    "affinity": [
+     2
+    ],
+    "threads": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "NUMBA_NUM_THREADS": "1"
+    },
+    "archive": 0.16731308201269712,
+    "archived": {
+     "mean": 9.315688523507539e-14,
+     "sd": 4.1522341120980855e-14,
+     "prediction": 1.681441939934797e-12,
+     "logZ": 4.547473508864641e-13,
+     "held_score": 2.2737367544323206e-13,
+     "ok": true
+    }
+   }
+  }
+ }
+}

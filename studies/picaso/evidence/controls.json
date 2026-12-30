@@ -1,0 +1,75 @@
+{
+  "max_abs_rebuilt_vs_original": {
+    "mix/dev.npz": {
+      "native": 0.0,
+      "fast": 0.0,
+      "b": 0.0
+    },
+    "mix/weak.npz": {
+      "native": 0.0,
+      "b": 0.0,
+      "effect": 0.0
+    },
+    "prospect/dev.npz": {
+      "stock": 0.0,
+      "fast": 0.0,
+      "b": 0.0
+    },
+    "posterior/truth.npz": {
+      "native": 0.0,
+      "truth": 0.0
+    }
+  },
+  "held96": {
+    "native": [
+      1.0913936421275139e-11,
+      2.9103830456733704e-11
+    ],
+    "likelihood": [
+      4.320099833421409e-12,
+      3.637978807091713e-12
+    ],
+    "rss": 969.859375,
+    "elapsed": 329.2464102380036,
+    "cpu": 327.247540134,
+    "n": 96,
+    "affinity": [
+      2
+    ]
+  },
+  "new_mie_dev_max_ppm": [
+    7.275957614183426e-12,
+    2.9103830456733704e-11,
+    2.2737367544323206e-12,
+    1.2505552149377763e-12
+  ],
+  "new_design_dev_max_ppm": [
+    7.275957614183426e-12,
+    5.093170329928398e-11,
+    1.4551915228366852e-11
+  ],
+  "original_family_physical_and_inference": {
+    "quad": {
+      "postwall": 1.0187952410051366,
+      "postcpu": 1.035144106,
+      "rss_post": 198.21484375,
+      "total": 312.49775353200675,
+      "totalcpu": 310.80558932099996,
+      "rss": 690.8359375,
+      "post_affinity": [
+        2
+      ]
+    },
+    "smc": {
+      "postwall": 4.658362133995979,
+      "postcpu": 4.487579109,
+      "rss_post": 576.75390625,
+      "total": 1602.5551552199904,
+      "totalcpu": 1592.5889497570001,
+      "rss": 724.08984375,
+      "post_affinity": [
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "reference/config.json": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/config.json",
+    "sha256": "c9b6b69e43853d9418fc3ffa7c6bd9e246755c57ce44c35b858843add3f8d2eb",
+    "git_blob": "e644d0deee0aeb92548d21884e3f3f0fbf6fbc32"
+  },
+  "reference/input_tomls/defaults_priors.toml": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/input_tomls/defaults_priors.toml",
+    "sha256": "76c679b351a27a8e509c2ef24c676daf5de2e99ad22395b77ab4845f73cb85a8",
+    "git_blob": "1fc27dd655b202428f5c77e52fdafcfddee16344"
+  },
+  "reference/input_tomls/driver.toml": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/input_tomls/driver.toml",
+    "sha256": "66f4982698fb8455ea9c15fa0b6bbce213f306b3c73f3ee1b60810b00a573a08",
+    "git_blob": "0eb58843592e7fbf31684ab0f5ea0e7ac6818170"
+  },
+  "reference/opacities/CIA_DS_aug_2015.dat": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/opacities/CIA_DS_aug_2015.dat",
+    "sha256": "366c2f07364c25daf72502cfdfbbe08b2af2f782d2740809be981d1c9caead97",
+    "git_blob": "e40befbdddecc11d8eb04de4500333f7913fe817"
+  },
+  "reference/opacities/H2H2_ov2_eq.tbl": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/opacities/H2H2_ov2_eq.tbl",
+    "sha256": "fc0fafdd7dee8cfe4d3adcad24bb9e0ddaefe96f0bfcfe2598ca297b3362a821",
+    "git_blob": "90bdbdf8b77f66a499bff57d028fe09815e64505"
+  },
+  "reference/opacities/grid1460.csv": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/opacities/grid1460.csv",
+    "sha256": "ee08efd7c3d072a82b93220fb00872cbe99463e3568844f18089999a90db82cf",
+    "git_blob": "cb9ad7fcf1249a3cd4be1a7826088d6c8c998c7d"
+  },
+  "reference/opacities/h2minus.csv": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/opacities/h2minus.csv",
+    "sha256": "0ea7c83ae92e899c1e397eae01c908c4cb2d07b4b709c1fdf6c0a48d0423e375",
+    "git_blob": "e4a0f5c89c6df8b386e8453e633c161c37a90b94"
+  },
+  "reference/opacities/raman.txt": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/opacities/raman.txt",
+    "sha256": "f1e1c220413d5b131ccae5b76e63ca18a101c6c934633b8795bce329e9d90231",
+    "git_blob": "b0fac4bd4716b3eb30615c90530c47445859a979"
+  },
+  "reference/references/reference_list.json": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/references/reference_list.json",
+    "sha256": "27665cfebb9e795d6b00162f6e541df4d338d9a09d259dbe20cc127655db8de8",
+    "git_blob": "4ea74344da90cc338c509ccc57a76cd5262c2ad5"
+  },
+  "reference/references/references.bib": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/references/references.bib",
+    "sha256": "19577c7ee4bfc7c497abfe5ae6799e7481dffbaf2c036d3c710437f6b83ebc92",
+    "git_blob": "76716f79d204e9e1b83baa76a37b9c2d76e6abf8"
+  },
+  "reference/version.md": {
+    "url": "https://raw.githubusercontent.com/natashabatalha/picaso/16b428fb299bcf6663a29b828c0fdef376c6af66/reference/version.md",
+    "sha256": "74caab44b1d3d319a412bbf5d2d4b5a0547a21064e7aa7a57c199b71c319c24c",
+    "git_blob": "59087b72909503bee44b750f39c15e2264b70436"
+  }
+}

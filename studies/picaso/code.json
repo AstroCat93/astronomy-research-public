@@ -1,0 +1,177 @@
+{
+ "picaso/WIP_justplotit.py": {
+  "git_blob": "187bacb715c7352d54cb66c143455a20d7fb5421",
+  "matches": false,
+  "sha256": "7a72de92a2cf390dec9035587205c7b2abacaa4d52436841bfa8d5442f29265f"
+ },
+ "picaso/__init__.py": {
+  "git_blob": "d285068bdb1257097a72fb7bc0760e02b162e91d",
+  "matches": true,
+  "sha256": "287759c9f6ec6d0ee47c21ba2667b83b46f17e01ab11e016f020b69f1cc788a7"
+ },
+ "picaso/analyze.py": {
+  "git_blob": "ef2db6d4960e84300ce638b68776b4d2d62cc9d9",
+  "matches": true,
+  "sha256": "6776f8b834fd6abb38664716b402a8671903cc79e6515e92d331061a8ed7297f"
+ },
+ "picaso/atmsetup.py": {
+  "git_blob": "8e29f53a778961e9c2badf8b085866bd9000f48f",
+  "matches": true,
+  "sha256": "aba057d1cb0c31df0d29c962ae4e47370735fb962f1fd1c2da8c6fac220169bc"
+ },
+ "picaso/build_3d_input.py": {
+  "git_blob": "7c1c5e71306b4b75ef90f1b00830973d70afcc15",
+  "matches": true,
+  "sha256": "4226277ddedb7fcd859e28e33388fe38e10d33361863747e1ac410520cbf229a"
+ },
+ "picaso/climate.py": {
+  "git_blob": "ae67bd048bd04a89d6f2947c4ba22b0e971e9aef",
+  "matches": true,
+  "sha256": "f22f4eb333c8df191d33760ffaa790a0d48d359c64bea6c84b6427d5b93d09e4"
+ },
+ "picaso/data.py": {
+  "git_blob": "1ea564b3dba05be8a08de6550e64836af1bf7307",
+  "matches": false,
+  "sha256": "46eba7d778978b15e03b6d8ef12da948279abe62ce61067792156eab48ccd227"
+ },
+ "picaso/deq_chem.py": {
+  "git_blob": "a44911bfcc10d8c1d964ac7c09f5443c32d86db1",
+  "matches": true,
+  "sha256": "2c4d03f56048f66777abb300401bd009ebe8470be23f3541655ca6f7de2905ee"
+ },
+ "picaso/disco.py": {
+  "git_blob": "000811da0e18d94b4f01ed748b17b43c5a6cec42",
+  "matches": true,
+  "sha256": "9a9a0f45013aa6f1efb78baed8d9d95654a48e0101f30dd42b87f3dc17acd4e9"
+ },
+ "picaso/driver.py": {
+  "git_blob": "b9777c94ebbddc041c8d07a7fa186612819da9d3",
+  "matches": true,
+  "sha256": "2c71f7a814be720a350659bab6adc7604cf743cdf8061978fee56a5f558e22f3"
+ },
+ "picaso/driver_ui/Home.py": {
+  "git_blob": "23008013731ff078c9811257ebe02f59ae4b916a",
+  "matches": true,
+  "sha256": "b73f8ab93167ecafa8de6a6b679a1f442e18d3d1bfcd60fb8064a7be91f579f5"
+ },
+ "picaso/driver_ui/__init__.py": {
+  "git_blob": "58c2069cd21e94f216c30fc61226ad57fe0d5784",
+  "matches": true,
+  "sha256": "edf4fee9dd6d5fba33fd6895e8aba9da916874481cdaa0a642fd7446fd5f0205"
+ },
+ "picaso/driver_ui/pages/1_Setup_Reference_Data.py": {
+  "git_blob": "27171b856dc8b19114382c099c61ef0dd892d394",
+  "matches": true,
+  "sha256": "f6859c57baf373ad76be8c7f2a92cf72b4a461bf7be30e76ddd50b1c439f2ff8"
+ },
+ "picaso/driver_ui/pages/2_Spectrum_&_Retrieval_Setup.py": {
+  "git_blob": "6250aaac055438cd37097d166fdfc9140bc2c616",
+  "matches": true,
+  "sha256": "918abff8b72173d51a8734f52d2728a1b94333de45b34d197e67770911aadb17"
+ },
+ "picaso/driver_ui/pages/3_Retrieval_Analysis.py": {
+  "git_blob": "d78af874b698d82e386f1435d0cfd244bed43faf",
+  "matches": true,
+  "sha256": "ad86c56d5a6ef2d1dfaefa4d2d14538876bc2950582521f88a001ee1a3743916"
+ },
+ "picaso/driver_ui/pages/4_Compute_Information_Content_WIP.py": {
+  "git_blob": "3ad9da2313e1d2118cf3e9c15ab150d146c6e96e",
+  "matches": true,
+  "sha256": "75c9473a2c5d555ae1725dc1c4657d973f8868880e2594e9d725e94d2381f49f"
+ },
+ "picaso/driver_ui/pages/__init__.py": {
+  "git_blob": "0be03ab3c3ff1a4362591c0d251da674cb82bc3f",
+  "matches": true,
+  "sha256": "bed64ebc2f34324b5ac02af533ce4a3a292f4dbed76f1a451d538a34ca688d11"
+ },
+ "picaso/elements.py": {
+  "git_blob": "a4c721a5eeb3203b08e9bb329505d7a748fd198e",
+  "matches": true,
+  "sha256": "5fe45d99c1b0c90314aa7f48eb138489685e7e39bacd4b4cf774592a8305af05"
+ },
+ "picaso/fluxes.py": {
+  "git_blob": "3d27e30fc8a8fe4c3aae0a000cce4cead884c871",
+  "matches": true,
+  "sha256": "208a6cc2b12f06c1ad7b1aa500dca2a0e06b262c901e6f4c935dae089478385f"
+ },
+ "picaso/fluxes_noalloc.py": {
+  "git_blob": "951ab883d5a1af80d124f7d7bc09578e8943b4d2",
+  "matches": true,
+  "sha256": "21bd1153dee02860d4c46fd4a481d47e7ecd58c3d15d5c476e5119660029d524"
+ },
+ "picaso/information_content.py": {
+  "git_blob": "4418ffbdaffa438681e133568d767de2c8926b20",
+  "matches": true,
+  "sha256": "5a2c13f54fd266a34772cc7f486c0ec16f1b101585acd85656f1a92c116ad57d"
+ },
+ "picaso/integration_testing.py": {
+  "git_blob": "79951c1943c1cbd0bcfc8d44680bf7993613e6e3",
+  "matches": true,
+  "sha256": "cd76869655a1979dd57b0528ac4cad1e0f44f480ba5f6e7bf5f7dcb9a02926aa"
+ },
+ "picaso/io_utils.py": {
+  "git_blob": "ccefcf3e14381f4bd19eb85901eb2e28a883ac2b",
+  "matches": true,
+  "sha256": "87bd679ff162a7449bdce8005ecfd5c2f6ba2954bd83d289e8d5a567e6f0f15c"
+ },
+ "picaso/justdoit.py": {
+  "git_blob": "0dc5bf7391ecb7ee1c52f76926a9a93e1afca463",
+  "matches": true,
+  "sha256": "25eab5bc8ce736b71ed3a5a12c300338a13249c6baa89af8cb8c288f12c15797"
+ },
+ "picaso/justplotit.py": {
+  "git_blob": "fda8f1ca4ec908f24971ba616e2cf1aefc595929",
+  "matches": false,
+  "sha256": "8604a9b6af39cf9b9d08f764a971e2f0fb1e1cb80196736e618f4949996708a4"
+ },
+ "picaso/model_compare.py": {
+  "git_blob": "ce3f9db100527c50ffc4d5708d82313f9b0d4dde",
+  "matches": true,
+  "sha256": "fb110cf849130f167f14e0da954b7e5e7d6453829de5f9787fa43ee6e0b11d1f"
+ },
+ "picaso/opacity_factory.py": {
+  "git_blob": "3ef4b27c654d2628d864c60c7bb675a44a160152",
+  "matches": true,
+  "sha256": "222ab804c6efc4d28e4696e1bcc12ce2fdca53db17c84f863241dbc660a31d91"
+ },
+ "picaso/optics.py": {
+  "git_blob": "5f1e15f2488c7ef52e518bd70965a4906becde18",
+  "matches": true,
+  "sha256": "35172fd2ca95f0a7e32fa0956c949e97483fc265e91df9dddf321c07e824474a"
+ },
+ "picaso/parameterizations.py": {
+  "git_blob": "d1bb3baf4c4a35f27e9c567d8fe3717559302599",
+  "matches": true,
+  "sha256": "093a0f53b86dde4dd6a0e6e1cbd03fa39c22e952c8ae64e67289932165396dc1"
+ },
+ "picaso/photochem.py": {
+  "git_blob": "e56dcba0e22fb2ff88b012be184cbabe65f3a532",
+  "matches": true,
+  "sha256": "fefcd8b2b4b61977773db995a012e638e471ca1fb885e83623f84b0302032f6d"
+ },
+ "picaso/rayleigh.py": {
+  "git_blob": "49fbead3aef57d7a799447759f9c96f2a38eea8f",
+  "matches": true,
+  "sha256": "881a4a7d2f74518ec2b457fad2b30e40a98f365bbcd2f299a00f279363111f5f"
+ },
+ "picaso/references.py": {
+  "git_blob": "45461d872a5ece6dd7227f30748187d89d65dff9",
+  "matches": true,
+  "sha256": "1251a57fa29e692ab706167e6003aefdd53b8a675ac3e09b9f4a63705b5fc5e9"
+ },
+ "picaso/retrieval.py": {
+  "git_blob": "55317a8c435fd9c4909c70f604fca9bb20dad34b",
+  "matches": true,
+  "sha256": "99514b05d210a5e25af65c9020d7767eccbb07c5076c54585b5487759fd84c17"
+ },
+ "picaso/run_opa_factory.py": {
+  "git_blob": "71225f0072392a633c327b0242feee9c0715a7da",
+  "matches": true,
+  "sha256": "227a036e05065584d3fb3bf350bb9ae715cafce5007f7a7d7c6785e16e95cda6"
+ },
+ "picaso/wavelength.py": {
+  "git_blob": "cdec7238a187d68a30120c954f4aa439687add81",
+  "matches": true,
+  "sha256": "f165179225faaef59b88d615b26f366f5fe6053d950edfabc0d79fc6dc977057"
+ }
+}

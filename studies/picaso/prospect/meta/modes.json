@@ -1,0 +1,17 @@
+{
+  "cam.csv": {
+    "size": 43568,
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+transitspec+where+plntname%3D%27WASP-39+b%27+and+instrument+like+%27%25NIRCam%25%27+order+by+centralwavelng&format=csv",
+    "sha256": "50665a035c6150d39c0beb649c26b7c152ebe6211b6c58bf1407aa01ce554e95"
+  },
+  "hi.csv": {
+    "size": 125212,
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+transitspec+where+plntname%3D%27WASP-39+b%27+and+instrument+like+%27%25G395H%25%27+order+by+centralwavelng&format=csv",
+    "sha256": "2f43f4840a8256423917a0bfe7a5e4fa96635530f3259ce24ca8830ed6384170"
+  },
+  "lo.csv": {
+    "size": 75481,
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+transitspec+where+plntname%3D%27WASP-39+b%27+and+instrument+like+%27%25PRISM%25%27+order+by+centralwavelng&format=csv",
+    "sha256": "65e415e13e6015418b4d80c63a6b549f490d2f9a3fa1ad76c41376752a10caf2"
+  }
+}

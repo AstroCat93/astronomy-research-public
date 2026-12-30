@@ -1,0 +1,7 @@
+{
+ "size": 2248,
+ "sha256": "95a92b8ae36db1559f7b8c88a8388387aeecd7fe0c2b54adea68854da5c0eaac",
+ "md5": "5f1ca9d0619deb591979c4031d1d701b",
+ "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Cpl_bmassj%2Cpl_radj%2Cst_rad%2Cst_teff%2Cpl_refname+from+ps+where+pl_name%3D%27WASP-39+b%27&format=csv",
+ "s": 1.9957540429995788
+}

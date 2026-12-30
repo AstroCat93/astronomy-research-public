@@ -1,0 +1,5 @@
+# Direct numerical dependencies tested for the isolated upstream replay on Python 3.12.14
+numpy==2.3.5
+scipy==1.17.0
+astropy==8.0.3
+scikit-learn==1.8.0

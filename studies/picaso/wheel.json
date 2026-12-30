@@ -1,0 +1,11 @@
+{
+ "filename": "picaso-4.1-py3-none-any.whl",
+ "size": 429306,
+ "digests": {
+  "blake2b_256": "e70cb906cc84b856f289acaaac5ed56fe084c3df3693ccda519f31072ecd3313",
+  "md5": "bab47d8b8790c18a007d9e02be782d03",
+  "sha256": "b1fb0fc862e848d9410acbe26ca949cad2bb75cf239116978a6fd91cd4864b52"
+ },
+ "url": "https://files.pythonhosted.org/packages/e7/0c/b906cc84b856f289acaaac5ed56fe084c3df3693ccda519f31072ecd3313/picaso-4.1-py3-none-any.whl",
+ "upload_time": "2026-09-22T21:55:51"
+}
